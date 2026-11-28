@@ -1,0 +1,7 @@
+streamlit
+numpy
+faiss-cpu
+pypdf
+groq
+sentence-transformers
+langchain-text-splitters
